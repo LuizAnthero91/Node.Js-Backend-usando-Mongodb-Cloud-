@@ -12,4 +12,3 @@ async function conectaNaDatabase() {
 
 
 
-//mongodb+srv://luiz123:<luiz123>@cluster0.xjub7jj.mongodb.net/?appName=Cluster0
